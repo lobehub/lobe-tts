@@ -10,7 +10,8 @@ const tts = new OpenAITTS({ OPENAI_API_KEY: 'your-api-key' });
 const payload: OpenAITTSPayload = {
   input: '今天是美好的一天',
   options: {
-    model: 'tts-1',
+    // OpenAI 于 2027-01-06 下线 tts-1、tts-1-hd 和 gpt-4o-mini-tts，请填写你的服务端实际提供的 TTS 模型
+    model: 'your-tts-model',
     voice: 'alloy',
   },
 };
