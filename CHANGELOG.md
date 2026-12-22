@@ -2,6 +2,12 @@
 
 # Changelog
 
+## [6.1.1](https://github.com/lobehub/lobe-tts/compare/v6.1.0...v6.1.1) (2026-12-22)
+
+### Bug Fixes
+
+- **openai-tts:** stop falling back to the retiring tts-1 model ([36b9712](https://github.com/lobehub/lobe-tts/commit/36b97126a3b133ca2c032192cd5fe140d3e32cc4)), closes [#84](https://github.com/lobehub/lobe-tts/issues/84) [#83](https://github.com/lobehub/lobe-tts/issues/83)
+
 ## [Version&nbsp;6.1.0](https://github.com/lobehub/lobe-tts/compare/v6.0.1...v6.1.0)
 
 <sup>Released on **2026-11-12**</sup>
